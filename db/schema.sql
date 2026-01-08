@@ -1,0 +1,6 @@
+
+CREATE TABLE orders (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  item TEXT,
+  quantity INTEGER
+);
